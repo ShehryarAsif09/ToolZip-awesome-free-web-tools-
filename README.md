@@ -39,6 +39,7 @@ These sites aggregate many tools in one place — good for bookmarking as a firs
 | Tool | Description |
 |------|-------------|
 | Word Counter | Count words, characters, sentences, paragraphs |
+| [Sofia Instagram Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) | Check Instagram caption, hashtag and mention limits |
 | Case Converter | Convert between camelCase, snake_case, UPPER, Title Case |
 | Duplicate Line Remover | Remove repeated lines from any text block |
 | Text Diff Checker | Compare two blocks of text and highlight differences |
